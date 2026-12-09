@@ -1,16 +1,15 @@
-## Hi there 👋
+# 🌷 Hey there! I'm Menaga
 
-<!--
-**Menaga0411/Menaga0411** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my little corner of GitHub! ✨
 
-Here are some ideas to get you started:
+🎓 CSE Student | 2nd Year
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Just getting started with the world of programming.
+
+💻 Currently exploring Java and Web Development.
+
+🧩 Learning through small projects and new experiences.
+
+☁️ Believe in progress, not perfection!
+
+💜 Thanks for stopping by!
