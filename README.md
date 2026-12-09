@@ -1,5 +1,7 @@
 ![Welcome](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Welcome!&fontSize=50&fontColor=ffffff)
-# 🌷 Hey there! I'm Menaga
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=30&duration=2500&pause=1000&color=B57EDC&center=true&vCenter=true&width=500&lines=Hey+there!+I'm+Menaga+%F0%9F%8C%B7" />
+</h1>
 
 Welcome to my little corner of GitHub! ✨
 
