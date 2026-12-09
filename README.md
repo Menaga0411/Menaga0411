@@ -1,3 +1,4 @@
+![Welcome](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Welcome!&fontSize=50&fontColor=ffffff)
 # 🌷 Hey there! I'm Menaga
 
 Welcome to my little corner of GitHub! ✨
