@@ -14,3 +14,10 @@ Welcome to my little corner of GitHub! ✨
 ☁️ Believe in progress, not perfection!
 
 💜 Thanks for stopping by!
+---
+
+🌱 Things I'm Learning
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,html,css,js" />
+</p>
